@@ -2,7 +2,7 @@
   const I18N = window.AH_HELP_I18N;
   if (!I18N) return;
 
-  const STORAGE_KEY = "ah.help.lang";
+  const STORAGE_KEY = "ah.help.lang.v2";
   const htmlLang = { de: "de", en: "en", fi: "fi", fr: "fr", it: "it", gsw: "gsw" };
 
   function detectLang() {

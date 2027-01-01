@@ -15,9 +15,9 @@ window.AH_HELP_I18N = {
   strings: {
     de: {
       "lang.label": "Sprache",
-      "header.sub": "Hilfe · Open Beta",
+      "header.sub": "Hilfe",
       "nav.home": "Start",
-      "nav.join": "Beta beitreten",
+      "nav.join": "Beitreten",
       "nav.signin": "Anmelden & PIN",
       "nav.android": "Android-App",
       "nav.ios": "iPhone (TestFlight)",
@@ -26,11 +26,11 @@ window.AH_HELP_I18N = {
 
       "home.meta.title": "Hilfe — Alles Hockey",
       "home.meta.description":
-        "Was ALLES-HOCKEY ist: Spielerprofil, Clubhaus, Clubs finden, Spieler finden. Open Beta, nur auf Einladung.",
+        "Was ALLES-HOCKEY ist: Spielerprofil, Clubhaus, Clubs finden, Spieler finden. Nur auf Einladung.",
       "home.kicker": "Was ist das?",
       "home.title": "Alles Hockey",
       "home.lead":
-        "ALLES-HOCKEY ist die Open Beta für Amateurhockey. Ein Spielerprofil und ein Clubhaus sind gratis. Du kannst einen Club finden und Spieler finden. Der Beitritt ist nur auf Einladung. Eine Mitgliedschaft kann man noch nicht kaufen.",
+        "ALLES-HOCKEY ist das digitale Zuhause für Amateurhockey. Ein Spielerprofil und ein Clubhaus sind gratis. Du kannst einen Club finden und Spieler finden. Der Beitritt ist nur auf Einladung. Eine Mitgliedschaft kann man noch nicht kaufen.",
       "home.what.title": "Was du kannst",
       "home.what.lm":
         "<strong>Spielerprofil und Clubhaus</strong> — gratis erstellen und teilen. Noah Berger und HC Muster sind Beispiele.",
@@ -38,21 +38,21 @@ window.AH_HELP_I18N = {
         "<strong>Einen Club finden</strong> — suchen, filtern, vergleichen und merken.",
       "home.what.map": "<strong>Spieler finden</strong> — suchen, filtern, vergleichen und merken.",
       "home.note":
-        'Open Beta, nur auf Einladung. Gleicher Eingang wie <a href="https://hockeyschlampe.ch/">hockeyschlampe.ch</a>. Storefront: <a href="https://alles-hockey.ch/">alles-hockey.ch</a>.',
-      "home.ctaBeta": "Open Beta öffnen",
-      "home.help.title": "Beta-Hilfe",
+        'Nur auf Einladung. Gleicher Eingang wie <a href="https://hockeyschlampe.ch/">hockeyschlampe.ch</a>. Storefront: <a href="https://alles-hockey.ch/">alles-hockey.ch</a>.',
+      "home.ctaBeta": "App öffnen",
+      "home.help.title": "Hilfe",
       "home.help.lead": "Einladung erhalten? Hier starten.",
       "home.help.join": "So trittst du bei",
       "home.help.signin": "E-Mail-Code → PIN",
       "home.help.android": "Android installieren",
       "home.help.ios": "iPhone installieren",
 
-      "join.meta.title": "Beta beitreten — Alles Hockey Hilfe",
-      "join.meta.description": "Alles Hockey Beta-Hilfe: Einladung, PIN und App-Installation.",
+      "join.meta.title": "Beitreten — Alles Hockey Hilfe",
+      "join.meta.description": "Alles Hockey Hilfe: Einladung, PIN und App-Installation.",
       "join.kicker": "Nur auf Einladung",
       "join.title": "So trittst du bei",
       "join.lead":
-        "ALLES-HOCKEY ist die Open Beta. Der Beitritt ist nur auf Einladung. Ein Operator trägt deine E-Mail ein — es gibt keine öffentliche Registrierung.",
+        "ALLES-HOCKEY ist live. Der Beitritt ist nur auf Einladung. Ein Operator trägt deine E-Mail ein — es gibt keine öffentliche Registrierung.",
       "join.s1": "Warte auf die Alles-Hockey-Einladungsmail (Code + Link).",
       "join.s2":
         'Optional: zuerst die Handy-App installieren — <a href="/help/install-android.html">Android-APK</a> oder <a href="/help/install-ios.html">iPhone via TestFlight</a>.',
@@ -65,7 +65,7 @@ window.AH_HELP_I18N = {
       "join.ctaIos": "iPhone",
 
       "signin.meta.title": "Anmelden & PIN — Alles Hockey Hilfe",
-      "signin.meta.description": "Alles Hockey Beta-Hilfe: Einladung, PIN und App-Installation.",
+      "signin.meta.description": "Alles Hockey Hilfe: Einladung, PIN und App-Installation.",
       "signin.kicker": "Zwei Schritte",
       "signin.title": "E-Mail-Code → PIN erstellen",
       "signin.lead":
@@ -81,7 +81,7 @@ window.AH_HELP_I18N = {
         "PIN vergessen? «Code per E-Mail» nutzen — danach kannst du nach dem Login eine neue PIN setzen.",
 
       "android.meta.title": "Android-App — Alles Hockey Hilfe",
-      "android.meta.description": "Alles Hockey Beta-Hilfe: Einladung, PIN und App-Installation.",
+      "android.meta.description": "Alles Hockey Hilfe: Einladung, PIN und App-Installation.",
       "android.kicker": "Android",
       "android.title": "Alles-Hockey-App installieren",
       "android.lead":
@@ -93,16 +93,16 @@ window.AH_HELP_I18N = {
         "Zeigt der Launcher noch ein altes Capacitor-Icon? Vorherige Build deinstallieren, dann neu installieren.",
       "android.s4": "In der App: E-Mail-Code → PIN erstellen.",
       "android.note":
-        "Package-ID: ch.alleshockey.app · Neuester Build folgt dem Web-Beta-Versionszug.",
+        "Package-ID: ch.alleshockey.app · Neuester Build folgt dem Web-Versionszug.",
       "android.ctaIos": "Lieber iPhone?",
 
       "ios.meta.title": "iPhone-App (TestFlight) — Alles Hockey Hilfe",
       "ios.meta.description":
-        "Alles Hockey auf dem iPhone via TestFlight für die geschlossene Beta installieren.",
+        "Alles Hockey auf dem iPhone via TestFlight installieren.",
       "ios.kicker": "iPhone",
       "ios.title": "Via TestFlight installieren",
       "ios.lead":
-        "Noch kein App-Store-Download. Die Beta kommt über Apple TestFlight — gleiche Capacitor-Shell wie Android, lädt app.alles-hockey.ch.",
+        "Noch kein App-Store-Download. Die App kommt über Apple TestFlight — gleiche Capacitor-Shell wie Android, lädt app.alles-hockey.ch.",
       "ios.s1":
         "Schick uns die <strong>Apple-ID-E-Mail</strong>, die du auf dem iPhone nutzt (kann von der Alles-Hockey-Einladung abweichen). Wir tragen dich als TestFlight-Tester ein.",
       "ios.s2":
@@ -119,7 +119,7 @@ window.AH_HELP_I18N = {
       "ios.ctaSignin": "Anmelden & PIN",
 
       "notes.meta.title": "Release notes — Alles Hockey Hilfe",
-      "notes.meta.description": "Alles Hockey Beta-Hilfe: Einladung, PIN und App-Installation.",
+      "notes.meta.description": "Alles Hockey Hilfe: Einladung, PIN und App-Installation.",
       "notes.kicker": "Release notes",
       "notes.title": "Was live ist",
       "notes.web": "Web: <strong>v0.0.2-mcp-alpha-19</strong> auf app.alles-hockey.ch",
@@ -127,13 +127,13 @@ window.AH_HELP_I18N = {
       "notes.auth": "Auth: Einladungs-E-Mail-Code → PIN erstellen → später E-Mail + PIN",
       "notes.note":
         "Tester-Paste-Notes stehen auch im Monorepo unter <code>RELEASE-NOTES.md</code>.",
-      "notes.cta": "Beta öffnen"
+      "notes.cta": "App öffnen"
     },
     en: {
       "lang.label": "Language",
-      "header.sub": "Help · Open Beta",
+      "header.sub": "Help",
       "nav.home": "Home",
-      "nav.join": "Join beta",
+      "nav.join": "Join",
       "nav.signin": "Sign in & PIN",
       "nav.android": "Android app",
       "nav.ios": "iPhone (TestFlight)",
@@ -142,11 +142,11 @@ window.AH_HELP_I18N = {
 
       "home.meta.title": "Help — Alles Hockey",
       "home.meta.description":
-        "What ALLES-HOCKEY is: a Player Profile, a Clubhouse, find a club, find players. Open Beta, invite only.",
+        "What ALLES-HOCKEY is: a Player Profile, a Clubhouse, find a club, find players. Invite only.",
       "home.kicker": "What is this?",
       "home.title": "Alles Hockey",
       "home.lead":
-        "ALLES-HOCKEY is the Open Beta for amateur hockey. A Player Profile and a Clubhouse are free. You can find a club and find players. Joining is invite only. A membership cannot be bought yet.",
+        "ALLES-HOCKEY is the digital home of amateur hockey. A Player Profile and a Clubhouse are free. You can find a club and find players. Joining is invite only. A membership cannot be bought yet.",
       "home.what.title": "What you can do",
       "home.what.lm":
         "<strong>Player Profile and Clubhouse</strong> — free to create and share. Noah Berger and HC Muster are examples.",
@@ -154,21 +154,21 @@ window.AH_HELP_I18N = {
         "<strong>Find a club</strong> — search, filter, compare, and save.",
       "home.what.map": "<strong>Find players</strong> — search, filter, compare, and save.",
       "home.note":
-        'Open Beta, invite only. Same front door as <a href="https://hockeyschlampe.ch/">hockeyschlampe.ch</a>. Storefront: <a href="https://alles-hockey.ch/">alles-hockey.ch</a>.',
-      "home.ctaBeta": "Open the Open Beta",
-      "home.help.title": "Beta help",
+        'Invite only. Same front door as <a href="https://hockeyschlampe.ch/">hockeyschlampe.ch</a>. Storefront: <a href="https://alles-hockey.ch/">alles-hockey.ch</a>.',
+      "home.ctaBeta": "Open the app",
+      "home.help.title": "Help",
       "home.help.lead": "Got an invite? Start here.",
       "home.help.join": "How to join",
       "home.help.signin": "Email code → PIN",
       "home.help.android": "Install Android",
       "home.help.ios": "Install iPhone",
 
-      "join.meta.title": "Join the beta — Alles Hockey Help",
-      "join.meta.description": "Alles Hockey beta help: invite, PIN, and app install.",
+      "join.meta.title": "Join — Alles Hockey Help",
+      "join.meta.description": "Alles Hockey help: invite, PIN, and app install.",
       "join.kicker": "Invitation only",
       "join.title": "How to join",
       "join.lead":
-        "ALLES-HOCKEY is the Open Beta. Joining is invite only. An operator adds your email — there is no public signup.",
+        "ALLES-HOCKEY is live. Joining is invite only. An operator adds your email — there is no public signup.",
       "join.s1": "Wait for the Alles Hockey invite email (code + link).",
       "join.s2":
         'Optional: install the phone app first — <a href="/help/install-android.html">Android APK</a> or <a href="/help/install-ios.html">iPhone via TestFlight</a>.',
@@ -181,7 +181,7 @@ window.AH_HELP_I18N = {
       "join.ctaIos": "iPhone",
 
       "signin.meta.title": "Sign in & PIN — Alles Hockey Help",
-      "signin.meta.description": "Alles Hockey beta help: invite, PIN, and app install.",
+      "signin.meta.description": "Alles Hockey help: invite, PIN, and app install.",
       "signin.kicker": "Two steps",
       "signin.title": "Email code → Create PIN",
       "signin.lead": "Mail codes expire. The PIN is what you use after logout — same pattern as kcal.",
@@ -196,7 +196,7 @@ window.AH_HELP_I18N = {
         "Forgot PIN? Use “Email me a code”, then you can set a new PIN after sign-in.",
 
       "android.meta.title": "Android app — Alles Hockey Help",
-      "android.meta.description": "Alles Hockey beta help: invite, PIN, and app install.",
+      "android.meta.description": "Alles Hockey help: invite, PIN, and app install.",
       "android.kicker": "Android",
       "android.title": "Install the Alles Hockey app",
       "android.lead":
@@ -207,15 +207,15 @@ window.AH_HELP_I18N = {
       "android.s3":
         "If the launcher still shows an old Capacitor icon, uninstall the previous build first, then install again.",
       "android.s4": "Sign in with email code → Create PIN inside the app.",
-      "android.note": "Package id: ch.alleshockey.app · Latest build tracks the web beta version train.",
+      "android.note": "Package id: ch.alleshockey.app · Latest build tracks the web version train.",
       "android.ctaIos": "iPhone instead?",
 
       "ios.meta.title": "iPhone app (TestFlight) — Alles Hockey Help",
-      "ios.meta.description": "Install Alles Hockey on iPhone via TestFlight for the closed beta.",
+      "ios.meta.description": "Install Alles Hockey on iPhone via TestFlight for the app.",
       "ios.kicker": "iPhone",
       "ios.title": "Install via TestFlight",
       "ios.lead":
-        "There is no App Store download yet. The beta ships through Apple TestFlight — same Capacitor shell as Android, loading app.alles-hockey.ch.",
+        "There is no App Store download yet. The app ships through Apple TestFlight — same Capacitor shell as Android, loading app.alles-hockey.ch.",
       "ios.s1":
         "Send us the <strong>Apple ID email</strong> you use on the iPhone (can differ from your Alles Hockey invite email). We add you as a TestFlight tester.",
       "ios.s2":
@@ -232,20 +232,20 @@ window.AH_HELP_I18N = {
       "ios.ctaSignin": "Sign-in & PIN",
 
       "notes.meta.title": "Release notes — Alles Hockey Help",
-      "notes.meta.description": "Alles Hockey beta help: invite, PIN, and app install.",
+      "notes.meta.description": "Alles Hockey help: invite, PIN, and app install.",
       "notes.kicker": "Release notes",
       "notes.title": "What is live",
       "notes.web": "Web: <strong>v0.0.2-mcp-alpha-19</strong> on app.alles-hockey.ch",
       "notes.android": "Android: <strong>0.0.2-mcp-alpha-18</strong> APK (Alles Hockey icon)",
       "notes.auth": "Auth: invite email code → Create PIN → later email + PIN",
       "notes.note": "Tester paste notes also live in the monorepo <code>RELEASE-NOTES.md</code>.",
-      "notes.cta": "Open beta"
+      "notes.cta": "Open the app"
     },
     fi: {
       "lang.label": "Kieli",
-      "header.sub": "Ohje · suljettu beta",
+      "header.sub": "Ohje",
       "nav.home": "Koti",
-      "nav.join": "Liity betaan",
+      "nav.join": "Liity",
       "nav.signin": "Kirjautuminen & PIN",
       "nav.android": "Android-sovellus",
       "nav.ios": "iPhone (TestFlight)",
@@ -254,33 +254,33 @@ window.AH_HELP_I18N = {
 
       "home.meta.title": "Ohje — Alles Hockey",
       "home.meta.description":
-        "Mikä Alles Hockey on ja miten liityt suljettuun betaan (kutsu, PIN, Android, iPhone).",
+        "Mikä ALLES-HOCKEY on: pelaajaprofiili, Clubhouse, etsi seura, etsi pelaajia. Vain kutsulla.",
       "home.kicker": "Mikä tämä on?",
       "home.title": "Alles Hockey",
       "home.lead":
-        "Sveitsiläinen jääkiekkotaulu tälle illalle, ei joskus: löydä tai ilmoita last-minute-pelaajia, maalivahteja ja jääaikaa — plus käytettyä varustetta.",
+        "ALLES-HOCKEY on amatöörijääkiekon digitaalinen koti. Pelaajaprofiili ja Clubhouse ovat ilmaisia. Voit etsiä seuran ja pelaajia. Liittyminen on vain kutsulla. Jäsenyyttä ei voi vielä ostaa.",
       "home.what.title": "Mitä voit tehdä",
       "home.what.lm":
-        "<strong>Last Minute</strong> — lyhytikäiset “HS Cards”: kenet tarvitaan, milloin, missä, taso. Yhteystieto näkyy vasta napautuksen jälkeen.",
+        "<strong>Pelaajaprofiili ja Clubhouse</strong> — ilmaista luoda ja jakaa. Noah Berger ja HC Muster ovat esimerkkejä.",
       "home.what.sc":
-        "<strong>2ndChance</strong> — käytetyt mailat, suojat, luistimet yms.; ilmoitukset vanhenevat nopeasti.",
-      "home.what.map": "<strong>Kartta</strong> — näe mitä on lähellä.",
+        "<strong>Etsi seura</strong> — hae, suodata, vertaa ja merkitse.",
+      "home.what.map": "<strong>Etsi pelaajia</strong> — hae, suodata, vertaa ja merkitse.",
       "home.note":
-        'Suljettu beta, vain kutsulla. Sama tuoteperhe kuin <a href="https://hockeyschlampe.ch/">hockeyschlampe.ch</a> (selain). Storefront: <a href="https://alles-hockey.ch/">alles-hockey.ch</a>.',
-      "home.ctaBeta": "Avaa beta",
-      "home.help.title": "Beta-ohje",
+        'Vain kutsulla. Sama tuoteperhe kuin <a href="https://hockeyschlampe.ch/">hockeyschlampe.ch</a> (selain). Storefront: <a href="https://alles-hockey.ch/">alles-hockey.ch</a>.',
+      "home.ctaBeta": "Avaa appi",
+      "home.help.title": "Ohje",
       "home.help.lead": "Sait kutsun? Aloita tästä.",
       "home.help.join": "Näin liityt",
       "home.help.signin": "Sähköpostikoodi → PIN",
       "home.help.android": "Asenna Android",
       "home.help.ios": "Asenna iPhone",
 
-      "join.meta.title": "Liity betaan — Alles Hockey -ohje",
-      "join.meta.description": "Alles Hockey beta-ohje: kutsu, PIN ja sovelluksen asennus.",
+      "join.meta.title": "Liity — Alles Hockey -ohje",
+      "join.meta.description": "Alles Hockey -ohje: kutsu, PIN ja sovelluksen asennus.",
       "join.kicker": "Vain kutsu",
       "join.title": "Näin liityt",
       "join.lead":
-        "Alles Hockey on kutsupohjainen, kun testaamme Last Minute + 2ndChancea oikeilla pelaajilla. Operaattori lisää sähköpostisi — julkista rekisteröitymistä ei ole.",
+        "ALLES-HOCKEY on live. Liittyminen on vain kutsulla. Operaattori lisää sähköpostisi — julkista rekisteröitymistä ei ole.",
       "join.s1": "Odota Alles Hockey -kutsusähköpostia (koodi + linkki).",
       "join.s2":
         'Valinnainen: asenna ensin puhelinsovellus — <a href="/help/install-android.html">Android-APK</a> tai <a href="/help/install-ios.html">iPhone TestFlightilla</a>.',
@@ -293,7 +293,7 @@ window.AH_HELP_I18N = {
       "join.ctaIos": "iPhone",
 
       "signin.meta.title": "Kirjautuminen & PIN — Alles Hockey -ohje",
-      "signin.meta.description": "Alles Hockey beta-ohje: kutsu, PIN ja sovelluksen asennus.",
+      "signin.meta.description": "Alles Hockey -ohje: kutsu, PIN ja sovelluksen asennus.",
       "signin.kicker": "Kaksi vaihetta",
       "signin.title": "Sähköpostikoodi → Luo PIN",
       "signin.lead":
@@ -309,7 +309,7 @@ window.AH_HELP_I18N = {
         "Unohdit PIN:in? Käytä “Lähetä koodi” — sitten voit asettaa uuden PIN:in kirjautumisen jälkeen.",
 
       "android.meta.title": "Android-sovellus — Alles Hockey -ohje",
-      "android.meta.description": "Alles Hockey beta-ohje: kutsu, PIN ja sovelluksen asennus.",
+      "android.meta.description": "Alles Hockey -ohje: kutsu, PIN ja sovelluksen asennus.",
       "android.kicker": "Android",
       "android.title": "Asenna Alles Hockey -sovellus",
       "android.lead":
@@ -321,15 +321,15 @@ window.AH_HELP_I18N = {
         "Jos käynnistimessä näkyy vanha Capacitor-ikoni, poista edellinen build ensin ja asenna uudelleen.",
       "android.s4": "Kirjaudu sovelluksessa: sähköpostikoodi → Luo PIN.",
       "android.note":
-        "Package-id: ch.alleshockey.app · Uusin build seuraa web-betan versiojunaa.",
+        "Package-id: ch.alleshockey.app · Uusin build seuraa web-versiojunaa.",
       "android.ctaIos": "Mieluummin iPhone?",
 
       "ios.meta.title": "iPhone-sovellus (TestFlight) — Alles Hockey -ohje",
-      "ios.meta.description": "Asenna Alles Hockey iPhoneen TestFlightilla suljettua betaa varten.",
+      "ios.meta.description": "Asenna Alles Hockey iPhoneen TestFlightilla.",
       "ios.kicker": "iPhone",
       "ios.title": "Asenna TestFlightilla",
       "ios.lead":
-        "Ei vielä App Store -latausta. Beta tulee Apple TestFlightilla — sama Capacitor-kuori kuin Androidilla, lataa app.alles-hockey.ch.",
+        "Ei vielä App Store -latausta. Appi tulee Apple TestFlightilla — sama Capacitor-kuori kuin Androidilla, lataa app.alles-hockey.ch.",
       "ios.s1":
         "Lähetä meille <strong>Apple ID -sähköposti</strong>, jota käytät iPhonessa (voi erota Alles Hockey -kutsusta). Lisäämme sinut TestFlight-testeriksi.",
       "ios.s2":
@@ -346,20 +346,20 @@ window.AH_HELP_I18N = {
       "ios.ctaSignin": "Kirjautuminen & PIN",
 
       "notes.meta.title": "Julkaisutiedot — Alles Hockey -ohje",
-      "notes.meta.description": "Alles Hockey beta-ohje: kutsu, PIN ja sovelluksen asennus.",
+      "notes.meta.description": "Alles Hockey -ohje: kutsu, PIN ja sovelluksen asennus.",
       "notes.kicker": "Julkaisutiedot",
       "notes.title": "Mikä on live",
       "notes.web": "Web: <strong>v0.0.2-mcp-alpha-19</strong> osoitteessa app.alles-hockey.ch",
       "notes.android": "Android: <strong>0.0.2-mcp-alpha-18</strong> APK (Alles Hockey -ikoni)",
       "notes.auth": "Auth: kutsusähköpostikoodi → Luo PIN → myöhemmin sähköposti + PIN",
       "notes.note": "Tester-muistiinpanot myös monorepon <code>RELEASE-NOTES.md</code>-tiedostossa.",
-      "notes.cta": "Avaa beta"
+      "notes.cta": "Avaa appi"
     },
     fr: {
       "lang.label": "Langue",
-      "header.sub": "Aide · bêta fermée",
+      "header.sub": "Aide",
       "nav.home": "Accueil",
-      "nav.join": "Rejoindre la bêta",
+      "nav.join": "Rejoindre",
       "nav.signin": "Connexion & PIN",
       "nav.android": "App Android",
       "nav.ios": "iPhone (TestFlight)",
@@ -368,33 +368,33 @@ window.AH_HELP_I18N = {
 
       "home.meta.title": "Aide — Alles Hockey",
       "home.meta.description":
-        "Ce qu’est Alles Hockey et comment rejoindre la bêta fermée (invitation, PIN, Android, iPhone).",
+        "Ce qu’est ALLES-HOCKEY : un profil joueur, un Clubhouse, trouver un club, trouver des joueurs. Sur invitation.",
       "home.kicker": "Qu’est-ce que c’est ?",
       "home.title": "Alles Hockey",
       "home.lead":
-        "Un tableau suisse de hockey sur glace pour ce soir, pas un jour : trouver ou publier joueurs, gardiens et glace last minute — plus acheter ou vendre du matériel d’occasion.",
+        "ALLES-HOCKEY est la maison numérique du hockey amateur. Un profil joueur et un Clubhouse sont gratuits. Tu peux trouver un club et trouver des joueurs. L’adhésion se fait sur invitation. Un abonnement ne peut pas encore s’acheter.",
       "home.what.title": "Ce que tu peux faire",
       "home.what.lm":
-        "<strong>Last Minute</strong> — « HS Cards » de courte durée : qui est besoin, quand, où, niveau. Contact seulement si quelqu’un clique.",
+        "<strong>Profil joueur et Clubhouse</strong> — gratuits à créer et à partager. Noah Berger et HC Muster sont des exemples.",
       "home.what.sc":
-        "<strong>2ndChance</strong> — bâtons, protections, patins d’occasion ; les annonces expirent vite pour garder le board frais.",
-      "home.what.map": "<strong>Carte</strong> — vois ce qui est à proximité.",
+        "<strong>Trouver un club</strong> — chercher, filtrer, comparer et retenir.",
+      "home.what.map": "<strong>Trouver des joueurs</strong> — chercher, filtrer, comparer et retenir.",
       "home.note":
-        'Bêta fermée, sur invitation. Même famille produit que <a href="https://hockeyschlampe.ch/">hockeyschlampe.ch</a> (navigateur). Storefront : <a href="https://alles-hockey.ch/">alles-hockey.ch</a>.',
-      "home.ctaBeta": "Ouvrir la bêta",
-      "home.help.title": "Aide bêta",
+        'Sur invitation. Même famille produit que <a href="https://hockeyschlampe.ch/">hockeyschlampe.ch</a> (navigateur). Storefront : <a href="https://alles-hockey.ch/">alles-hockey.ch</a>.',
+      "home.ctaBeta": "Ouvrir l’app",
+      "home.help.title": "Aide",
       "home.help.lead": "Tu as une invitation ? Commence ici.",
       "home.help.join": "Comment rejoindre",
       "home.help.signin": "Code e-mail → PIN",
       "home.help.android": "Installer Android",
       "home.help.ios": "Installer iPhone",
 
-      "join.meta.title": "Rejoindre la bêta — Aide Alles Hockey",
-      "join.meta.description": "Aide bêta Alles Hockey : invitation, PIN et installation d’app.",
+      "join.meta.title": "Rejoindre — Aide Alles Hockey",
+      "join.meta.description": "Aide Alles Hockey : invitation, PIN et installation d’app.",
       "join.kicker": "Sur invitation seulement",
       "join.title": "Comment rejoindre",
       "join.lead":
-        "Alles Hockey est sur invitation pendant que nous testons Last Minute + 2ndChance avec de vrais joueurs. Un opérateur ajoute ton e-mail — pas d’inscription publique.",
+        "ALLES-HOCKEY est en ligne. L’adhésion se fait sur invitation. Un opérateur ajoute ton e-mail — pas d’inscription publique.",
       "join.s1": "Attends l’e-mail d’invitation Alles Hockey (code + lien).",
       "join.s2":
         'Optionnel : installe d’abord l’app — <a href="/help/install-android.html">APK Android</a> ou <a href="/help/install-ios.html">iPhone via TestFlight</a>.',
@@ -407,7 +407,7 @@ window.AH_HELP_I18N = {
       "join.ctaIos": "iPhone",
 
       "signin.meta.title": "Connexion & PIN — Aide Alles Hockey",
-      "signin.meta.description": "Aide bêta Alles Hockey : invitation, PIN et installation d’app.",
+      "signin.meta.description": "Aide Alles Hockey : invitation, PIN et installation d’app.",
       "signin.kicker": "Deux étapes",
       "signin.title": "Code e-mail → Créer un PIN",
       "signin.lead":
@@ -423,7 +423,7 @@ window.AH_HELP_I18N = {
         "PIN oublié ? Utilise « M’envoyer un code », puis tu pourras définir un nouveau PIN après connexion.",
 
       "android.meta.title": "App Android — Aide Alles Hockey",
-      "android.meta.description": "Aide bêta Alles Hockey : invitation, PIN et installation d’app.",
+      "android.meta.description": "Aide Alles Hockey : invitation, PIN et installation d’app.",
       "android.kicker": "Android",
       "android.title": "Installer l’app Alles Hockey",
       "android.lead":
@@ -435,16 +435,16 @@ window.AH_HELP_I18N = {
         "Si le lanceur montre encore une ancienne icône Capacitor, désinstalle d’abord l’ancien build, puis réinstalle.",
       "android.s4": "Dans l’app : code e-mail → Créer un PIN.",
       "android.note":
-        "Package id : ch.alleshockey.app · Le dernier build suit le train de version de la bêta web.",
+        "Package id : ch.alleshockey.app · Le dernier build suit le train de version web.",
       "android.ctaIos": "Plutôt iPhone ?",
 
       "ios.meta.title": "App iPhone (TestFlight) — Aide Alles Hockey",
       "ios.meta.description":
-        "Installer Alles Hockey sur iPhone via TestFlight pour la bêta fermée.",
+        "Installer Alles Hockey sur iPhone via TestFlight.",
       "ios.kicker": "iPhone",
       "ios.title": "Installer via TestFlight",
       "ios.lead":
-        "Pas encore de téléchargement App Store. La bêta passe par Apple TestFlight — même coquille Capacitor qu’Android, charge app.alles-hockey.ch.",
+        "Pas encore de téléchargement App Store. L’app passe par Apple TestFlight — même coquille Capacitor qu’Android, charge app.alles-hockey.ch.",
       "ios.s1":
         "Envoie-nous l’<strong>e-mail Apple ID</strong> utilisé sur l’iPhone (peut différer de l’invitation Alles Hockey). On t’ajoute comme testeur TestFlight.",
       "ios.s2":
@@ -461,7 +461,7 @@ window.AH_HELP_I18N = {
       "ios.ctaSignin": "Connexion & PIN",
 
       "notes.meta.title": "Notes de version — Aide Alles Hockey",
-      "notes.meta.description": "Aide bêta Alles Hockey : invitation, PIN et installation d’app.",
+      "notes.meta.description": "Aide Alles Hockey : invitation, PIN et installation d’app.",
       "notes.kicker": "Notes de version",
       "notes.title": "Ce qui est en ligne",
       "notes.web": "Web : <strong>v0.0.2-mcp-alpha-19</strong> sur app.alles-hockey.ch",
@@ -469,13 +469,13 @@ window.AH_HELP_I18N = {
       "notes.auth": "Auth : code e-mail d’invitation → Créer PIN → plus tard e-mail + PIN",
       "notes.note":
         "Notes testeurs aussi dans le monorepo <code>RELEASE-NOTES.md</code>.",
-      "notes.cta": "Ouvrir la bêta"
+      "notes.cta": "Ouvrir l’app"
     },
     it: {
       "lang.label": "Lingua",
-      "header.sub": "Aiuto · beta chiusa",
+      "header.sub": "Aiuto",
       "nav.home": "Home",
-      "nav.join": "Entra in beta",
+      "nav.join": "Entra",
       "nav.signin": "Accesso & PIN",
       "nav.android": "App Android",
       "nav.ios": "iPhone (TestFlight)",
@@ -484,33 +484,33 @@ window.AH_HELP_I18N = {
 
       "home.meta.title": "Aiuto — Alles Hockey",
       "home.meta.description":
-        "Cos’è Alles Hockey e come entrare nella beta chiusa (invito, PIN, Android, iPhone).",
+        "Cos’è ALLES-HOCKEY: profilo giocatore, Clubhouse, trovare un club, trovare giocatori. Solo su invito.",
       "home.kicker": "Cos’è?",
       "home.title": "Alles Hockey",
       "home.lead":
-        "Una bacheca svizzera di hockey su ghiaccio per stasera, non un giorno: trova o pubblica giocatori, portieri e ghiaccio last minute — più comprare o vendere materiale usato.",
+        "ALLES-HOCKEY è la casa digitale dell’hockey amatoriale. Un profilo giocatore e un Clubhouse sono gratis. Puoi trovare un club e trovare giocatori. L’ingresso è solo su invito. Un abbonamento non si può ancora comprare.",
       "home.what.title": "Cosa puoi fare",
       "home.what.lm":
-        "<strong>Last Minute</strong> — “HS Cards” di breve durata: chi serve, quando, dove, livello. Contatto solo se qualcuno clicca.",
+        "<strong>Profilo giocatore e Clubhouse</strong> — gratis da creare e condividere. Noah Berger e HC Muster sono esempi.",
       "home.what.sc":
-        "<strong>2ndChance</strong> — bastoni, protezioni, pattini usati; gli annunci scadono in fretta.",
-      "home.what.map": "<strong>Mappa</strong> — vedi cosa c’è vicino.",
+        "<strong>Trovare un club</strong> — cercare, filtrare, confrontare e salvare.",
+      "home.what.map": "<strong>Trovare giocatori</strong> — cercare, filtrare, confrontare e salvare.",
       "home.note":
-        'Beta chiusa, solo su invito. Stessa famiglia di prodotto di <a href="https://hockeyschlampe.ch/">hockeyschlampe.ch</a> (browser). Storefront: <a href="https://alles-hockey.ch/">alles-hockey.ch</a>.',
-      "home.ctaBeta": "Apri la beta",
-      "home.help.title": "Aiuto beta",
+        'Solo su invito. Stessa famiglia di prodotto di <a href="https://hockeyschlampe.ch/">hockeyschlampe.ch</a> (browser). Storefront: <a href="https://alles-hockey.ch/">alles-hockey.ch</a>.',
+      "home.ctaBeta": "Apri l’app",
+      "home.help.title": "Aiuto",
       "home.help.lead": "Hai un invito? Inizia qui.",
       "home.help.join": "Come entrare",
       "home.help.signin": "Codice email → PIN",
       "home.help.android": "Installa Android",
       "home.help.ios": "Installa iPhone",
 
-      "join.meta.title": "Entra in beta — Aiuto Alles Hockey",
-      "join.meta.description": "Aiuto beta Alles Hockey: invito, PIN e installazione app.",
+      "join.meta.title": "Entra — Aiuto Alles Hockey",
+      "join.meta.description": "Aiuto Alles Hockey: invito, PIN e installazione app.",
       "join.kicker": "Solo su invito",
       "join.title": "Come entrare",
       "join.lead":
-        "Alles Hockey è su invito mentre testiamo Last Minute + 2ndChance con giocatori veri. Un operatore aggiunge la tua email — niente registrazione pubblica.",
+        "ALLES-HOCKEY è live. L’ingresso è solo su invito. Un operatore aggiunge la tua email — niente registrazione pubblica.",
       "join.s1": "Attendi l’email di invito Alles Hockey (codice + link).",
       "join.s2":
         'Opzionale: installa prima l’app — <a href="/help/install-android.html">APK Android</a> o <a href="/help/install-ios.html">iPhone via TestFlight</a>.',
@@ -523,7 +523,7 @@ window.AH_HELP_I18N = {
       "join.ctaIos": "iPhone",
 
       "signin.meta.title": "Accesso & PIN — Aiuto Alles Hockey",
-      "signin.meta.description": "Aiuto beta Alles Hockey: invito, PIN e installazione app.",
+      "signin.meta.description": "Aiuto Alles Hockey: invito, PIN e installazione app.",
       "signin.kicker": "Due passi",
       "signin.title": "Codice email → Crea PIN",
       "signin.lead":
@@ -539,7 +539,7 @@ window.AH_HELP_I18N = {
         "PIN dimenticato? Usa “Inviami un codice”, poi puoi impostare un nuovo PIN dopo l’accesso.",
 
       "android.meta.title": "App Android — Aiuto Alles Hockey",
-      "android.meta.description": "Aiuto beta Alles Hockey: invito, PIN e installazione app.",
+      "android.meta.description": "Aiuto Alles Hockey: invito, PIN e installazione app.",
       "android.kicker": "Android",
       "android.title": "Installa l’app Alles Hockey",
       "android.lead":
@@ -551,15 +551,15 @@ window.AH_HELP_I18N = {
         "Se il launcher mostra ancora una vecchia icona Capacitor, disinstalla prima il build precedente, poi reinstalla.",
       "android.s4": "Nell’app: codice email → Crea PIN.",
       "android.note":
-        "Package id: ch.alleshockey.app · L’ultimo build segue il treno di versione della beta web.",
+        "Package id: ch.alleshockey.app · L’ultimo build segue il treno di versione web.",
       "android.ctaIos": "Preferisci iPhone?",
 
       "ios.meta.title": "App iPhone (TestFlight) — Aiuto Alles Hockey",
-      "ios.meta.description": "Installa Alles Hockey su iPhone via TestFlight per la beta chiusa.",
+      "ios.meta.description": "Installa Alles Hockey su iPhone via TestFlight.",
       "ios.kicker": "iPhone",
       "ios.title": "Installa via TestFlight",
       "ios.lead":
-        "Non c’è ancora download dall’App Store. La beta passa da Apple TestFlight — stesso shell Capacitor di Android, carica app.alles-hockey.ch.",
+        "Non c’è ancora download dall’App Store. L’app passa da Apple TestFlight — stesso shell Capacitor di Android, carica app.alles-hockey.ch.",
       "ios.s1":
         "Inviaci l’<strong>email Apple ID</strong> che usi sull’iPhone (può differire dall’invito Alles Hockey). Ti aggiungiamo come tester TestFlight.",
       "ios.s2":
@@ -576,7 +576,7 @@ window.AH_HELP_I18N = {
       "ios.ctaSignin": "Accesso & PIN",
 
       "notes.meta.title": "Note di rilascio — Aiuto Alles Hockey",
-      "notes.meta.description": "Aiuto beta Alles Hockey: invito, PIN e installazione app.",
+      "notes.meta.description": "Aiuto Alles Hockey: invito, PIN e installazione app.",
       "notes.kicker": "Note di rilascio",
       "notes.title": "Cosa è live",
       "notes.web": "Web: <strong>v0.0.2-mcp-alpha-19</strong> su app.alles-hockey.ch",
@@ -584,13 +584,13 @@ window.AH_HELP_I18N = {
       "notes.auth": "Auth: codice email di invito → Crea PIN → poi email + PIN",
       "notes.note":
         "Note tester anche nel monorepo <code>RELEASE-NOTES.md</code>.",
-      "notes.cta": "Apri beta"
+      "notes.cta": "Apri l’app"
     },
     gsw: {
       "lang.label": "Sprach",
-      "header.sub": "Hilf · gschlosseni Beta",
+      "header.sub": "Hilf",
       "nav.home": "Start",
-      "nav.join": "Beta biitrete",
+      "nav.join": "Biitrete",
       "nav.signin": "Amälde & PIN",
       "nav.android": "Android-App",
       "nav.ios": "iPhone (TestFlight)",
@@ -599,33 +599,33 @@ window.AH_HELP_I18N = {
 
       "home.meta.title": "Hilf — Alles Hockey",
       "home.meta.description":
-        "Was Alles Hockey isch und wie du der gschlossene Beta biitrittssch (Iiladig, PIN, Android, iPhone).",
+        "Was ALLES-HOCKEY isch: Spielerprofil, Clubhaus, Clubs finde, Spieler finde. Nume uf Iiladig.",
       "home.kicker": "Was isch das?",
       "home.title": "Alles Hockey",
       "home.lead":
-        "Es Schwiizer Eishockey-Board für hüt Abend, nöd irgendwenn: last-minute Spieler, Goalies und Iisziit finde oder inseriere — plus bruchts Material chaufe oder verchaufe.",
+        "ALLES-HOCKEY isch s digitale Dehei für Amateurhockey. Es Spielerprofil und es Clubhaus sind gratis. Du chasch en Club finde und Spieler finde. Dr Bitritt isch nume uf Iiladig. E Mitgliedschaft cha me no nöd chaufe.",
       "home.what.title": "Was du chasch",
       "home.what.lm":
-        "<strong>Last Minute</strong> — churzlebiji «HS Cards»: wer brucht wird, wänn, wo, Niveau. Kontakt nume, wänn öpper durchklickt.",
+        "<strong>Spielerprofil und Clubhaus</strong> — gratis erstelle und teile. Noah Berger und HC Muster sind Bispil.",
       "home.what.sc":
-        "<strong>2ndChance</strong> — bruchti Schläger, Schoner, Schlittschue und meh; Inserat laufe schnäll ab, damit s Board frisch blibt.",
-      "home.what.map": "<strong>Charte</strong> — lueg, was i de Nöchi isch.",
+        "<strong>En Club finde</strong> — sueche, filtere, vergliiche und merke.",
+      "home.what.map": "<strong>Spieler finde</strong> — sueche, filtere, vergliiche und merke.",
       "home.note":
-        'Gschlosseni Beta, nume uf Iiladig. Gliichi Produktfamilie wie <a href="https://hockeyschlampe.ch/">hockeyschlampe.ch</a> (Browser). Storefront: <a href="https://alles-hockey.ch/">alles-hockey.ch</a>.',
-      "home.ctaBeta": "Beta öffne",
-      "home.help.title": "Beta-Hilf",
+        'Nume uf Iiladig. Gliichi Produktfamilie wie <a href="https://hockeyschlampe.ch/">hockeyschlampe.ch</a> (Browser). Storefront: <a href="https://alles-hockey.ch/">alles-hockey.ch</a>.',
+      "home.ctaBeta": "App öffne",
+      "home.help.title": "Hilf",
       "home.help.lead": "Iiladig übercho? Da starte.",
       "home.help.join": "So trittisch bi",
       "home.help.signin": "E-Mail-Code → PIN",
       "home.help.android": "Android installiere",
       "home.help.ios": "iPhone installiere",
 
-      "join.meta.title": "Beta biitrete — Alles Hockey Hilf",
-      "join.meta.description": "Alles Hockey Beta-Hilf: Iiladig, PIN und App-Installation.",
+      "join.meta.title": "Biitrete — Alles Hockey Hilf",
+      "join.meta.description": "Alles Hockey Hilf: Iiladig, PIN und App-Installation.",
       "join.kicker": "Nume uf Iiladig",
       "join.title": "So trittisch bi",
       "join.lead":
-        "Alles Hockey isch iiladigsbasiert, solang mir Last Minute + 2ndChance mit echte Spieler testet. En Operator treit dini E-Mail ii — es git kei öffentligi Registrierig.",
+        "ALLES-HOCKEY isch live. Dr Bitritt isch nume uf Iiladig. En Operator treit dini E-Mail ii — es git kei öffentligi Registrierig.",
       "join.s1": "Wart uf d Alles-Hockey-Iiladigmail (Code + Link).",
       "join.s2":
         'Optional: zersch d Handy-App installiere — <a href="/help/install-android.html">Android-APK</a> oder <a href="/help/install-ios.html">iPhone via TestFlight</a>.',
@@ -638,7 +638,7 @@ window.AH_HELP_I18N = {
       "join.ctaIos": "iPhone",
 
       "signin.meta.title": "Amälde & PIN — Alles Hockey Hilf",
-      "signin.meta.description": "Alles Hockey Beta-Hilf: Iiladig, PIN und App-Installation.",
+      "signin.meta.description": "Alles Hockey Hilf: Iiladig, PIN und App-Installation.",
       "signin.kicker": "Zwäi Schritt",
       "signin.title": "E-Mail-Code → PIN erstelle",
       "signin.lead":
@@ -654,7 +654,7 @@ window.AH_HELP_I18N = {
         "PIN vergässe? «Code per E-Mail» nutze — dernach chasch nach em Login e neui PIN setze.",
 
       "android.meta.title": "Android-App — Alles Hockey Hilf",
-      "android.meta.description": "Alles Hockey Beta-Hilf: Iiladig, PIN und App-Installation.",
+      "android.meta.description": "Alles Hockey Hilf: Iiladig, PIN und App-Installation.",
       "android.kicker": "Android",
       "android.title": "Alles-Hockey-App installiere",
       "android.lead":
@@ -666,16 +666,16 @@ window.AH_HELP_I18N = {
         "Zeigt de Launcher no es alts Capacitor-Icon? Vorherigi Build deinstalliere, denn neu installiere.",
       "android.s4": "I de App: E-Mail-Code → PIN erstelle.",
       "android.note":
-        "Package-ID: ch.alleshockey.app · Neuste Build folgt em Web-Beta-Versionszug.",
+        "Package-ID: ch.alleshockey.app · Neuste Build folgt em Web-Versionszug.",
       "android.ctaIos": "Lieber iPhone?",
 
       "ios.meta.title": "iPhone-App (TestFlight) — Alles Hockey Hilf",
       "ios.meta.description":
-        "Alles Hockey uf em iPhone via TestFlight für d gschlosseni Beta installiere.",
+        "Alles Hockey uf em iPhone via TestFlight für d App installiere.",
       "ios.kicker": "iPhone",
       "ios.title": "Via TestFlight installiere",
       "ios.lead":
-        "No kei App-Store-Download. D Beta chunnt über Apple TestFlight — gliichi Capacitor-Shell wie Android, ladet app.alles-hockey.ch.",
+        "No kei App-Store-Download. D App chunnt über Apple TestFlight — gliichi Capacitor-Shell wie Android, ladet app.alles-hockey.ch.",
       "ios.s1":
         "Schick üs d <strong>Apple-ID-E-Mail</strong>, wo du uf em iPhone nutzsch (cha vo de Alles-Hockey-Iiladig abwiiche). Mir treid dich als TestFlight-Tester ii.",
       "ios.s2":
@@ -692,7 +692,7 @@ window.AH_HELP_I18N = {
       "ios.ctaSignin": "Amälde & PIN",
 
       "notes.meta.title": "Release notes — Alles Hockey Hilf",
-      "notes.meta.description": "Alles Hockey Beta-Hilf: Iiladig, PIN und App-Installation.",
+      "notes.meta.description": "Alles Hockey Hilf: Iiladig, PIN und App-Installation.",
       "notes.kicker": "Release notes",
       "notes.title": "Was live isch",
       "notes.web": "Web: <strong>v0.0.2-mcp-alpha-19</strong> uf app.alles-hockey.ch",
@@ -700,7 +700,7 @@ window.AH_HELP_I18N = {
       "notes.auth": "Auth: Iiladig-E-Mail-Code → PIN erstelle → spöter E-Mail + PIN",
       "notes.note":
         "Tester-Paste-Notes stönd au im Monorepo under <code>RELEASE-NOTES.md</code>.",
-      "notes.cta": "Beta öffne"
+      "notes.cta": "App öffne"
     }
   }
 };
