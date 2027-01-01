@@ -19,17 +19,6 @@
     } catch {
       /* ignore */
     }
-    const nav = (navigator.languages || [navigator.language || ""]).map((l) =>
-      String(l).toLowerCase()
-    );
-    for (const l of nav) {
-      if (l.startsWith("de-ch") || l === "gsw") return "gsw";
-      if (l.startsWith("de")) return "de";
-      if (l.startsWith("en")) return "en";
-      if (l.startsWith("fi")) return "fi";
-      if (l.startsWith("fr")) return "fr";
-      if (l.startsWith("it")) return "it";
-    }
     return I18N.defaultLang;
   }
 

@@ -1,16 +1,16 @@
 /**
  * Alles Hockey help site i18n.
- * Default: German (de). Same languages as the entry sites.
+ * Default: Swiss German (gsw). Same languages as the entry sites.
  */
 window.AH_HELP_I18N = {
-  defaultLang: "de",
+  defaultLang: "gsw",
   langs: [
+    { code: "gsw", label: "Schweizerdeutsch" },
     { code: "de", label: "Deutsch" },
     { code: "en", label: "English" },
     { code: "fi", label: "Suomi" },
     { code: "fr", label: "Français" },
-    { code: "it", label: "Italiano" },
-    { code: "gsw", label: "Schweizerdeutsch" }
+    { code: "it", label: "Italiano" }
   ],
   strings: {
     de: {
